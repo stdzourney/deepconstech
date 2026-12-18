@@ -204,7 +204,13 @@ ul.menu>li:hover>a,.sub a:hover{color:#005BAC}
 .art span{border-color:#111}
 .a1 span:nth-child(n+2),.a2 span:nth-child(n+2){border-color:#11111188}
 .cta{background:#f7f7f7}
-.logo{gap:12px;line-height:1.2}
+.logo { gap: 12px; line-height: 1.2; }
+.logo .mk { width: 46px; height: 46px; flex: none; display: block; }
+footer .logo .mk { width: 40px; height: 40px; }
+.logo .lt { display: flex; flex-direction: column; }
+.logo b { font-size: 1.25rem; letter-spacing: -0.01em; color: #111; font-weight: 800; }
+.logo small { font-size: 0.8rem; color: #555; font-weight: 500; margin-top: 2px; }
+
 .logo .mk{width:auto;height:40px;object-fit:contain;display:block;flex:none}
 footer .logo .mk{height:36px}
 .logo .lt{display:flex;flex-direction:column}
@@ -230,7 +236,18 @@ footer .co{display:flex;justify-content:space-between;align-items:flex-start;gap
 <body>
 <header class="nav">
   <div class="wrap">
-    <a class="logo" href="#top" aria-label="DeepConsTech 홈"><img class="mk" src="images/logo.png" alt="DeepConsTech (주)딥컨스텍"></a>
+    <a class="logo" href="#top" aria-label="DeepConsTech 홈">
+  <svg class="mk" viewBox="0 0 44 44" aria-hidden="true">
+    <rect width="44" height="44" rx="8" fill="#005BAC"/>
+    <path d="M13 11h9a11 11 0 0 1 0 22h-9z" fill="#fff"/>
+    <path d="M18 16h4a6 6 0 0 1 0 12h-4z" fill="#005BAC"/>
+    <rect x="13" y="35" width="11" height="3" fill="#00AFEC"/>
+  </svg>
+  <span class="lt">
+    <b>DeepConsTech</b>
+    <small>(주)딥컨스텍</small>
+  </span>
+</a>
     <div class="right">
       <ul class="menu" id="menu">
         <li><a href="#about">회사 소개</a><ul class="sub"><li><a href="#about">회사 개요</a></li><li><a href="#contact">연락처</a></li></ul></li>
@@ -355,7 +372,18 @@ footer .co{display:flex;justify-content:space-between;align-items:flex-start;gap
 <footer>
   <div class="wrap">
     <div class="fl">
-      <a class="logo" href="#top" aria-label="DeepConsTech 홈"><img class="mk" src="images/logo.png" alt="DeepConsTech (주)딥컨스텍"></a>
+      <a class="logo" href="#top" aria-label="DeepConsTech 홈">
+  <svg class="mk" viewBox="0 0 44 44" aria-hidden="true">
+    <rect width="44" height="44" rx="8" fill="#005BAC"/>
+    <path d="M13 11h9a11 11 0 0 1 0 22h-9z" fill="#fff"/>
+    <path d="M18 16h4a6 6 0 0 1 0 12h-4z" fill="#005BAC"/>
+    <rect x="13" y="35" width="11" height="3" fill="#00AFEC"/>
+  </svg>
+  <span class="lt">
+    <b>DeepConsTech</b>
+    <small>(주)딥컨스텍</small>
+  </span>
+</a>
       <nav><a href="#about">회사 소개</a><a href="#services">서비스</a><a href="#partners">파트너</a><a href="#news">소식</a><a href="#contact">문의</a></nav>
     </div>
     <div class="co"><div class="ci"><span>㈜딥컨스텍</span><span>사업자 등록번호 281-81-03769</span><span>인천광역시 미추홀구 인하로 100, 1층 106호(용현동, 인하대학교 2호관)</span><span>TEL 032-860-7564</span><span>이메일 biz@deepconstech.co.kr</span></div><div class="cp">© 2026 DeepConsTechCo.,Ltd.</div></div>
